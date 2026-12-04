@@ -138,9 +138,139 @@ public class Main {
         departamentos.adi(new Departamento(3, "Resto del Mundo", e3));
 
         departamentos.mostrar();
-        
-        
+
         LS_NormalP partidos = new LS_NormalP();
-        
+
+// Partido 1: Real Madrid (101) vs FC Barcelona (102) - 4 goles, 3 faltas
+        NodoP p1 = new NodoP("12/01/2026", 101, 102);
+        p1.agregarGoles(7, 5, 101, 14);
+        p1.agregarGoles(9, 19, 102, 28);
+        p1.agregarGoles(9, 8, 101, 61);
+        p1.agregarGoles(11, 8, 102, 79);
+        p1.agregarFalta(2, 101, 22, "Amarilla");
+        p1.agregarFalta(4, 102, 45, "Amarilla");
+        p1.agregarFalta(6, 102, 83, "Roja");
+        partidos.adiFinal(p1);
+
+// Partido 2: Manchester City (201) vs Liverpool (202) - 3 goles, 2 faltas
+        NodoP p2 = new NodoP("19/01/2026", 201, 202);
+        p2.agregarGoles(9, 17, 201, 19);
+        p2.agregarGoles(11, 66, 202, 54);
+        p2.agregarGoles(16, -1, 201, 88);
+        p2.agregarFalta(3, 201, 37, "Amarilla");
+        p2.agregarFalta(5, 202, 71, "Amarilla");
+        partidos.adiFinal(p2);
+
+// Partido 3: Arsenal (203) vs Manchester City (201) - 2 goles, 4 faltas
+        NodoP p3 = new NodoP("26/01/2026", 203, 201);
+        p3.agregarGoles(7, 8, 203, 33);
+        p3.agregarGoles(9, 10, 201, 76);
+        p3.agregarFalta(41, 203, 18, "Amarilla");
+        p3.agregarFalta(2, 201, 49, "Amarilla");
+        p3.agregarFalta(6, 203, 64, "Amarilla");
+        p3.agregarFalta(5, 201, 89, "Amarilla");
+        partidos.adiFinal(p3);
+
+// Partido 4: Bayern Munich (301) vs Inter de Milan (302) - 5 goles, 1 falta
+        NodoP p4 = new NodoP("02/02/2026", 301, 302);
+        p4.agregarGoles(9, 42, 301, 11);
+        p4.agregarGoles(10, 23, 302, 25);
+        p4.agregarGoles(10, 6, 301, 40);
+        p4.agregarGoles(9, 2, 302, 67);
+        p4.agregarGoles(42, -1, 301, 85);
+        p4.agregarFalta(2, 301, 58, "Amarilla");
+        partidos.adiFinal(p4);
+
+// Partido 5: Paris Saint-Germain (303) vs Inter Miami (304) - 4 goles, 0 faltas
+        NodoP p5 = new NodoP("09/02/2026", 303, 304);
+        p5.agregarGoles(10, 2, 303, 15);
+        p5.agregarGoles(10, 18, 304, 39);
+        p5.agregarGoles(9, 17, 303, 62);
+        p5.agregarGoles(9, 10, 304, 81);
+        partidos.adiFinal(p5);
+
+// Partido 6: Liverpool (202) vs Arsenal (203) - 3 goles, 5 faltas
+        NodoP p6 = new NodoP("16/02/2026", 202, 203);
+        p6.agregarGoles(7, 10, 202, 21);
+        p6.agregarGoles(9, 11, 203, 48);
+        p6.agregarGoles(9, 11, 202, 74);
+        p6.agregarFalta(4, 202, 12, "Amarilla");
+        p6.agregarFalta(4, 203, 31, "Amarilla");
+        p6.agregarFalta(8, 202, 55, "Amarilla");
+        p6.agregarFalta(2, 203, 69, "Amarilla");
+        p6.agregarFalta(41, 203, 90, "Roja");
+        partidos.adiFinal(p6);
+
+// Partido 7: FC Barcelona (102) vs Bayern Munich (301) - 5 goles, 2 faltas
+        NodoP p7 = new NodoP("23/02/2026", 102, 301);
+        p7.agregarGoles(9, 8, 102, 9);
+        p7.agregarGoles(19, -1, 102, 27);
+        p7.agregarGoles(9, 7, 301, 51);
+        p7.agregarGoles(8, 10, 301, 68);
+        p7.agregarGoles(11, 19, 102, 84);
+        p7.agregarFalta(3, 301, 35, "Amarilla");
+        p7.agregarFalta(2, 102, 77, "Amarilla");
+        partidos.adiFinal(p7);
+
+// Partido 8: Inter de Milan (302) vs Paris Saint-Germain (303) - 2 goles, 6 faltas
+        NodoP p8 = new NodoP("02/03/2026", 302, 303);
+        p8.agregarGoles(20, -1, 302, 43);
+        p8.agregarGoles(29, 8, 303, 72);
+        p8.agregarFalta(95, 302, 16, "Amarilla");
+        p8.agregarFalta(5, 303, 29, "Amarilla");
+        p8.agregarFalta(23, 302, 50, "Amarilla");
+        p8.agregarFalta(2, 303, 63, "Amarilla");
+        p8.agregarFalta(2, 302, 78, "Amarilla");
+        p8.agregarFalta(5, 303, 86, "Roja");
+        partidos.adiFinal(p8);
+
+// Partido 9: Inter Miami (304) vs Real Madrid (101) - 4 goles, 1 falta
+        NodoP p9 = new NodoP("09/03/2026", 304, 101);
+        p9.agregarGoles(10, 5, 304, 17);
+        p9.agregarGoles(5, 10, 101, 34);
+        p9.agregarGoles(7, 9, 101, 59);
+        p9.agregarGoles(9, 7, 101, 82);
+        p9.agregarFalta(6, 304, 65, "Amarilla");
+        partidos.adiFinal(p9);
+
+// Partido 10: Real Madrid (101) vs Manchester City (201) - 4 goles, 3 faltas
+        NodoP p10 = new NodoP("16/03/2026", 101, 201);
+        p10.agregarGoles(8, -1, 101, 13);
+        p10.agregarGoles(17, 10, 201, 38);
+        p10.agregarGoles(9, 17, 201, 66);
+        p10.agregarGoles(9, 7, 101, 91);
+        p10.agregarFalta(3, 101, 24, "Amarilla");
+        p10.agregarFalta(16, 201, 53, "Amarilla");
+        p10.agregarFalta(2, 101, 80, "Amarilla");
+        partidos.adiFinal(p10);
+
+// Partido 11: FC Barcelona (102) vs Liverpool (202) - 3 goles, 2 faltas
+        NodoP p11 = new NodoP("23/03/2026", 102, 202);
+        p11.agregarGoles(11, 3, 102, 20);
+        p11.agregarGoles(18, 7, 202, 47);
+        p11.agregarGoles(11, -1, 202, 75);
+        p11.agregarFalta(4, 102, 41, "Amarilla");
+        p11.agregarFalta(5, 202, 87, "Amarilla");
+        partidos.adiFinal(p11);
+
+// Partido 12: Arsenal (203) vs Bayern Munich (301) - 2 goles, 4 faltas
+        NodoP p12 = new NodoP("30/03/2026", 203, 301);
+        p12.agregarGoles(8, 7, 203, 30);
+        p12.agregarGoles(9, -1, 301, 60);
+        p12.agregarFalta(4, 203, 15, "Amarilla");
+        p12.agregarFalta(6, 301, 44, "Amarilla");
+        p12.agregarFalta(41, 203, 70, "Amarilla");
+        p12.agregarFalta(2, 301, 88, "Roja");
+        partidos.adiFinal(p12);
+
+// Partido 13: Inter de Milan (302) vs Inter Miami (304) - 3 goles, 2 faltas
+        NodoP p13 = new NodoP("06/04/2026", 302, 304);
+        p13.agregarGoles(10, 20, 302, 18);
+        p13.agregarGoles(8, 10, 304, 52);
+        p13.agregarGoles(9, 23, 302, 79);
+        p13.agregarFalta(55, 304, 36, "Amarilla");
+        p13.agregarFalta(95, 302, 84, "Amarilla");
+        partidos.adiFinal(p13);
+
     }
 }
